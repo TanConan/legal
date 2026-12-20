@@ -10,7 +10,8 @@ import { spaPages } from "./plugins/spa-pages.ts";
 import { pagePaths } from "./src/router/paths.ts";
 
 export default defineConfig({
-  base: "/",
+  // Served as a project site of GitHub Pages: https://tanconan.github.io/legal/
+  base: "/legal/",
   plugins: [vue(), vueDevTools(), Icons({ compiler: "vue3" }), operator(), spaPages(Object.values(pagePaths))],
   define: {
     __VUE_I18N_FULL_INSTALL__: true,
