@@ -1,0 +1,8 @@
+// Compile-time values only. Everything themeable lives as a custom property in _tokens.scss.
+
+$breakpoints: (
+  xs: 576px,
+  sm: 768px,
+);
+
+$page-width: 46rem;

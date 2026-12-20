@@ -1,0 +1,55 @@
+{
+  "name": "legal",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "run-p type-check \"build-only {@}\" --",
+    "preview": "vite preview",
+    "build-only": "vite build",
+    "type-check": "vue-tsc --build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "run-s \"lint:*\"",
+    "lint:oxlint": "oxlint . --fix",
+    "lint:eslint": "eslint . --fix --cache",
+    "format": "prettier --write --experimental-cli src/ plugins/"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^5.3.0",
+    "vue": "^3.5.47",
+    "vue-i18n": "^11.4.25",
+    "vue-router": "^5.7.6"
+  },
+  "devDependencies": {
+    "@iconify-json/lucide": "^1.2.164",
+    "@tsconfig/node24": "^24.0.6",
+    "@types/node": "^24.19.4",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "@vue/eslint-config-typescript": "^14.9.0",
+    "@vue/test-utils": "^2.6.0",
+    "@vue/tsconfig": "^0.9.1",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-oxlint": "~1.95.0",
+    "eslint-plugin-vue": "~10.12.1",
+    "happy-dom": "^21.0.4",
+    "jiti": "^2.7.0",
+    "npm-run-all2": "^9.1.0",
+    "oxlint": "~1.95.0",
+    "prettier": "3.10.1",
+    "sass-embedded": "^1.108.2",
+    "typescript": "~6.0.3",
+    "unplugin-icons": "^24.0.0",
+    "vite": "^8.4.1",
+    "vite-plugin-vue-devtools": "^8.2.1",
+    "vitest": "^5.1.2",
+    "vue-eslint-parser": "^10.5.1",
+    "vue-tsc": "^3.3.14"
+  },
+  "engines": {
+    "node": "^24.12.0"
+  },
+  "packageManager": "pnpm@11.17.0"
+}

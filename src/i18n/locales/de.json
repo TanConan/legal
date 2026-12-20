@@ -1,0 +1,106 @@
+{
+  "site": {
+    "title": "Rechtliche Hinweise"
+  },
+  "nav": {
+    "label": "Seiten",
+    "home": "Übersicht",
+    "imprint": "Impressum",
+    "privacy": "Datenschutzerklärung",
+    "switchLanguage": "English",
+    "switchLanguageLabel": "Show in English"
+  },
+  "home": {
+    "intro": "Impressum und Datenschutzerklärung auf dieser Website gelten für alle meine Projekte.",
+    "projectsTitle": "Projekte",
+    "privacy": "Datenschutz"
+  },
+  "operator": {
+    "hidden": "Meine Kontaktdaten werden erst auf Anfrage angezeigt, damit Bots sie nicht automatisch auslesen können.",
+    "reveal": "Kontaktdaten anzeigen",
+    "email": "E-Mail",
+    "phone": "Telefon"
+  },
+  "imprint": {
+    "title": "Impressum",
+    "legal": "Angaben gemäß § 5 DDG",
+    "scope": "Dieses Impressum gilt für diese Website und für {projects}."
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung",
+    "updated": "Stand: {date}",
+    "controller": {
+      "title": "Verantwortlicher",
+      "intro": "Verantwortlich für die Datenverarbeitung im Sinne der Datenschutz-Grundverordnung (DSGVO):"
+    },
+    "overview": {
+      "title": "Überblick",
+      "text": "Diese Datenschutzerklärung gilt für diese Website und für alle unten aufgeführten Projekte. Ich setze keine Analyse-, Tracking- oder Werbedienste ein. Welche der unten beschriebenen Verarbeitungen stattfinden, hängt davon ab, welches Projekt Sie nutzen."
+    },
+    "projects": {
+      "title": "Projekte",
+      "uses": "Verarbeitungen in diesem Projekt:"
+    },
+    "services": {
+      "title": "Verarbeitungen im Einzelnen",
+      "usedBy": "Genutzt von: {users}",
+      "thisWebsite": "dieser Website"
+    },
+    "rights": {
+      "title": "Ihre Rechte",
+      "paragraphs": [
+        "Sie haben das Recht auf Auskunft über Ihre personenbezogenen Daten (Art. 15 DSGVO), auf Berichtigung (Art. 16) und Löschung (Art. 17), auf Einschränkung der Verarbeitung (Art. 18), auf Datenübertragbarkeit (Art. 20) und auf Widerspruch gegen die Verarbeitung (Art. 21). Eine Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3). Wenden Sie sich dafür an die Kontaktdaten in Abschnitt 1.",
+        "Daten, die nur in Ihrem Browser oder bei einem Dritten (etwa Google) gespeichert sind, liegen mir nicht vor. Sie können sie selbst in Ihrem Browser oder beim jeweiligen Anbieter löschen."
+      ]
+    },
+    "complaint": {
+      "title": "Beschwerderecht",
+      "text": "Sie haben das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO), insbesondere in dem EU-Mitgliedstaat Ihres gewöhnlichen Aufenthalts, Ihres Arbeitsplatzes oder des Orts des mutmaßlichen Verstoßes.",
+      "authority": "Für mich zuständig ist {authority}."
+    }
+  },
+  "services": {
+    "githubPages": {
+      "title": "Hosting bei GitHub Pages",
+      "paragraphs": [
+        "Die Website wird bei GitHub Pages gehostet, einem Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf einer Seite übermittelt Ihr Browser technische Daten an die Server von GitHub, insbesondere Ihre IP-Adresse, Datum und Uhrzeit des Abrufs, die aufgerufene Seite und die Kennung Ihres Browsers (User-Agent). GitHub protokolliert diese Daten, um die Seiten auszuliefern und die Sicherheit und Stabilität seines Dienstes zu gewährleisten. Ich habe auf diese Protokolle keinen Zugriff.",
+        "Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; mein berechtigtes Interesse liegt in der zuverlässigen und sicheren Bereitstellung der Website. Die Daten können in den USA verarbeitet werden. GitHub, Inc. ist nach dem EU-US Data Privacy Framework zertifiziert, für das ein Angemessenheitsbeschluss der Europäischen Kommission besteht (Art. 45 DSGVO). Mehr dazu in der {githubPrivacy}."
+      ],
+      "links": {
+        "githubPrivacy": "Datenschutzerklärung von GitHub"
+      }
+    },
+    "browserStorage": {
+      "title": "Speicherung in Ihrem Browser",
+      "paragraphs": [
+        "Die App läuft vollständig in Ihrem Browser. Ihre Inhalte und Einstellungen werden nur auf Ihrem Gerät gespeichert: im Speicher Ihres Browsers (Local Storage und IndexedDB) oder in Dateien, die Sie selbst speichern. Diese Daten werden weder an mich noch an einen von mir betriebenen Server übertragen, und ich kann sie nicht einsehen. Sie bleiben gespeichert, bis Sie sie löschen, etwa indem Sie die Websitedaten der App in Ihrem Browser löschen.",
+        "Die Speicherung auf Ihrem Gerät ist unbedingt erforderlich, um die von Ihnen genutzte App bereitzustellen (§ 25 Abs. 2 Nr. 2 TDDDG). Cookies oder ähnliche Technologien zu Analyse-, Tracking- oder Werbezwecken werden nicht eingesetzt."
+      ],
+      "links": {}
+    },
+    "googleDrive": {
+      "title": "Google Drive",
+      "paragraphs": [
+        "Sie können Dateien in Ihrem Google Drive speichern und von dort öffnen. Das ist freiwillig und geschieht erst, nachdem Sie sich in der App mit Google angemeldet haben. Erst dann lädt Ihr Browser die Anmeldung und die Dateiauswahl von Google (von accounts.google.com und apis.google.com) und verbindet sich direkt mit Google.",
+        "Die App fordert nur Zugriff auf Dateien an, die sie selbst erstellt hat oder die Sie mit ihr geöffnet haben (Berechtigung „drive.file“); Ihre übrigen Dateien kann sie nicht sehen. Um anzuzeigen, welches Konto verbunden ist, liest sie die E-Mail-Adresse Ihres Google-Kontos. Das Zugriffstoken, diese E-Mail-Adresse und der zuletzt verwendete Ordner werden nur in Ihrem Browser gespeichert. Ihre Dateien werden direkt zwischen Ihrem Browser und Google übertragen und laufen nie über mich.",
+        "Anbieter für Nutzer im EWR und in der Schweiz ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Daten können an die Google LLC in den USA übermittelt werden, die nach dem EU-US Data Privacy Framework zertifiziert ist. Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die Sie mit der Anmeldung erteilen. Sie können sie jederzeit widerrufen, indem Sie Ihr Konto in den Einstellungen der App trennen oder unter {googleConnections}. Mehr dazu in der {googlePrivacy}."
+      ],
+      "links": {
+        "googleConnections": "Verbindungen Ihres Google-Kontos",
+        "googlePrivacy": "Datenschutzerklärung von Google"
+      }
+    },
+    "externalImages": {
+      "title": "Bilder von anderen Websites",
+      "paragraphs": [
+        "Inhalte können Links auf Bilder anderer Websites enthalten. Wird ein solcher Inhalt angezeigt, lädt Ihr Browser das Bild direkt von dieser Website, die dabei Ihre IP-Adresse und die üblichen technischen Daten des Abrufs erhält. Ob solche Links verwendet werden, entscheidet, wer den Inhalt erstellt; auf die Verarbeitung der Daten durch diese Websites habe ich keinen Einfluss."
+      ],
+      "links": {}
+    }
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "text": "Diese Seite gibt es nicht.",
+    "home": "Zur Übersicht"
+  }
+}

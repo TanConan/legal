@@ -1,0 +1,64 @@
+@use "reset";
+@use "tokens";
+@use "fonts";
+
+body {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-md);
+  line-height: var(--line-height-base);
+  color: var(--color-text);
+  background-color: var(--color-background);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
+// Running text: the pages are mostly headings, paragraphs and lists.
+main {
+  h1 {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--line-height-tight);
+    margin-block: var(--space-md) var(--space-lg);
+  }
+
+  h2 {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--line-height-tight);
+    margin-block: var(--space-2xl) var(--space-sm);
+  }
+
+  h3 {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    margin-block: var(--space-xl) var(--space-xs);
+  }
+
+  p,
+  ul {
+    margin-block: var(--space-sm);
+  }
+
+  ul {
+    padding-left: var(--space-lg);
+  }
+
+  a {
+    color: var(--color-primary);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+    overflow-wrap: anywhere;
+    transition: color var(--duration-fast) var(--easing-standard);
+
+    &:hover {
+      color: var(--color-primary-hover);
+    }
+  }
+
+  [id] {
+    scroll-margin-top: var(--space-md);
+  }
+}
